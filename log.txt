@@ -1,0 +1,42 @@
+commit 7ea88708c4b75efd2b507be503e715eecb90ee89
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Sat Dec 5 07:45:04 2026 +0300
+
+    Merge feature-b into main: решил конфликт
+
+commit 9ba128d7c5fa56b17202e3a5dfe5c06325db43ab
+Merge: 7a24ab1 d90c215
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Sat Dec 5 07:44:26 2026 +0300
+
+    Merge feature-b into main: resolve conflict
+
+commit 7a24ab1c5a78a4678963ee48a84126a62552bda8
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Fri Dec 4 17:47:32 2026 +0300
+
+    main: изменил 3 строку
+
+commit d90c2159646acd364307ebf996e9484cfcf26579
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Thu Dec 3 17:25:58 2026 +0300
+
+    feature-b: добавил содержание 3 строки
+
+commit 81a91c425e8a86f06b01cc5c8527b92b66c8ba10
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Thu Dec 3 14:15:23 2026 +0300
+
+    feature-a: добавил содержание 4 строки
+
+commit 678acb43a59372ba9ef3ecfa915b383d51245520
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Thu Dec 3 14:11:10 2026 +0300
+
+    feature-a: добавил содержание 3 строки
+
+commit 6dca326f0e6a01f137b82e8a4fcfb0a69a4855c9
+Author: F3xxy <mihailsuhachev@gmail.com>
+Date:   Thu Dec 3 12:57:19 2026 +0300
+
+    Initial commit
